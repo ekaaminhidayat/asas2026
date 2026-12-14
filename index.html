@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#07111f">
+<title>Hasil Nilai ASAS Informatika VIII</title>
+<style>
+:root{--bg:#07111f;--panel:rgba(14,28,49,.78);--line:rgba(255,255,255,.12);--muted:#9fb2ca;--text:#f4f8ff;--cyan:#52e5ff;--green:#4be3a1;--red:#ff7188}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;color:var(--text);font-family:Inter,Segoe UI,Arial,sans-serif;background:radial-gradient(ellipse at 15% 5%,#12335b 0,transparent 35%),radial-gradient(ellipse at 90% 30%,#30205b 0,transparent 32%),linear-gradient(145deg,#050b16,#0a1729 55%,#10152c);overflow-x:hidden}
+#particles{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.wrap{width:min(1120px,92%);margin:auto;padding:34px 0 60px}.hero{position:relative;padding:34px 28px;border:1px solid var(--line);border-radius:28px;background:linear-gradient(135deg,rgba(22,49,80,.86),rgba(23,23,54,.78));box-shadow:0 25px 70px #0005;overflow:hidden;transform-style:preserve-3d}
+.hero:after{content:"";position:absolute;width:280px;height:280px;right:-80px;top:-130px;border-radius:50%;background:radial-gradient(circle,#52e5ff55,transparent 68%);pointer-events:none}
+.eyebrow{color:var(--cyan);font-size:.78rem;letter-spacing:.2em;font-weight:800}.hero h1{font-size:clamp(1.8rem,5vw,3.4rem);line-height:1.08;margin:12px 0}.hero p{color:#c1d1e5;margin:0;line-height:1.7}.school{margin-top:18px;font-size:.86rem;color:#9fb2ca}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:18px 0}.stat,.toolbar,.tablebox{border:1px solid var(--line);background:var(--panel);backdrop-filter:blur(14px);border-radius:20px;box-shadow:0 15px 40px #0003}.stat{padding:18px}.stat small{display:block;color:var(--muted);font-size:.78rem}.stat strong{display:block;font-size:1.8rem;margin-top:7px}
+.toolbar{padding:16px;display:grid;grid-template-columns:1fr 180px 150px;gap:10px;margin:18px 0}.field{width:100%;background:#071321;border:1px solid #30445e;color:white;border-radius:12px;padding:13px 14px;font-size:.95rem;outline:none}.field:focus{border-color:var(--cyan);box-shadow:0 0 0 3px #52e5ff20}
+.tablebox{overflow:hidden}.tablehead{padding:18px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--line)}.tablehead h2{font-size:1.05rem;margin:0}.tablehead span{font-size:.8rem;color:var(--muted)}.table-scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;min-width:560px}th,td{padding:13px 18px;text-align:left;border-bottom:1px solid #ffffff0d}th{font-size:.75rem;letter-spacing:.08em;color:#9fb2ca;background:#ffffff08}td{font-size:.9rem}tbody tr{transition:background .2s,transform .2s}tbody tr:hover{background:#52e5ff0d}.num{color:#8fa6c0;width:65px}.score{font-weight:800;font-variant-numeric:tabular-nums}.score.fail{color:#ff7188}.score.pass{color:#72f0ba}.bar{height:6px;width:82px;background:#ffffff15;border-radius:20px;overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,#50d7ff,#8a8bff)}.status{display:inline-flex;padding:6px 10px;border-radius:30px;font-size:.7rem;font-weight:800;letter-spacing:.04em}.pass{color:#72f0ba;background:#27c98620;border:1px solid #27c98655}.fail{color:#ff9aaa;background:#ff647a20;border:1px solid #ff647a55}
+.footer{text-align:center;color:#91a5bd;font-size:.8rem;padding:22px 8px}.empty{text-align:center;color:var(--muted);padding:28px}.hint{color:var(--muted);font-size:.8rem;line-height:1.6;margin:12px 3px}
+@media(max-width:720px){.wrap{width:94%;padding-top:18px}.hero{padding:26px 20px;border-radius:22px}.stats{grid-template-columns:repeat(2,1fr);gap:10px}.stat{padding:14px}.stat strong{font-size:1.5rem}.toolbar{grid-template-columns:1fr 1fr}.toolbar input{grid-column:1/-1}.tablehead{align-items:flex-start;flex-direction:column}.table-scroll{overflow:visible}table{min-width:0}thead{display:none}tbody tr{display:grid;grid-template-columns:1fr auto;gap:4px 10px;padding:13px 14px;border-bottom:1px solid #ffffff12}tbody td{padding:0;border:0}td.num{display:none}td:nth-child(2){font-weight:700;grid-column:1/2;grid-row:1}td:nth-child(3){grid-column:2;grid-row:1;text-align:right}td:nth-child(4){grid-column:1;grid-row:2}.bar{width:100px}td:nth-child(5){grid-column:2;grid-row:2;text-align:right} }
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="particles"></canvas>
+<main class="wrap" id="scene">
+<section class="hero" id="hero">
+<div class="eyebrow">PUSAT INFORMASI HASIL PENILAIAN</div>
+<h1>HASIL NILAI ASAS<br>INFORMATIKA VIII</h1>
+<p>Rekapitulasi hasil Asesmen Sumatif Akhir Semester mata pelajaran Informatika kelas VIII.</p>
+<div class="school">SMP NEGERI 1 SINDANG · TAHUN PELAJARAN 2026/2027</div>
+</section>
+<section class="stats" aria-label="Ringkasan nilai">
+<div class="stat"><small>Jumlah data</small><strong id="total">0</strong></div>
+<div class="stat"><small>Rata-rata nilai</small><strong id="average">0</strong></div>
+<div class="stat"><small>Tuntas (≥ 76)</small><strong id="passed">0</strong></div>
+<div class="stat"><small>Remedial (&lt; 75)</small><strong id="remedial">0</strong></div>
+</section>
+<section class="toolbar">
+<input class="field" id="search" type="search" placeholder="Cari nama peserta didik..." aria-label="Cari nama">
+<select class="field" id="filter" aria-label="Filter status">
+<option value="all">Semua status</option><option value="pass">Tuntas</option><option value="fail">Remedial</option>
+</select>
+<select class="field" id="sort" aria-label="Urutkan data">
+<option value="original">Urutan data</option><option value="high">Nilai tertinggi</option><option value="low">Nilai terendah</option><option value="az">Nama A–Z</option>
+</select>
+</section>
+<section class="tablebox">
+<div class="tablehead"><h2>Daftar Hasil Penilaian</h2><span id="shown">Menampilkan 0 data</span></div>
+<div class="table-scroll">
+<table><thead><tr><th>No.</th><th>Nama Peserta Didik</th><th>Nilai</th><th>Progress</th><th>Status</th></tr></thead>
+<tbody id="rows"></tbody></table>
+<div class="empty" id="empty" hidden>Tidak ada data yang cocok dengan pencarian.</div>
+</div></section>
+<p class="hint">Keterangan: nilai ≥ 76 dinyatakan <b>TUNTAS</b>, sedangkan nilai di bawah 76 dinyatakan <b>REMEDIAL</b>. Gunakan kolom pencarian untuk menemukan nama peserta didik.</p>
+<div class="footer">INFORMATIKA VIII · SMP NEGERI 1 SINDANG</div>
+</main>
+<script>
+const data = [{"score": 90, "name": "ADITYA FAEYZA PUTRA"}, {"score": 44, "name": "dinda aulia azzahra herdiansyah"}, {"score": 62, "name": "AIFA AHSANU NISA"}, {"score": 52, "name": "HELDA JAHWATUN NISA"}, {"score": 68, "name": "RAIKHAL PUTRA FEBRIAN"}, {"score": 72, "name": "EDO NURHADI"}, {"score": 56, "name": "ANDIKA ANDRI PRATAMA"}, {"score": 90, "name": "DICKY SAEFULLOH"}, {"score": 74, "name": "AULIA SALSABILLA"}, {"score": 48, "name": "Afrilia putri"}, {"score": 78, "name": "Ayi husnul arief"}, {"score": 82, "name": "MUHAMAD EGA SAPUTRA"}, {"score": 44, "name": "RANIM RAHMAWATI"}, {"score": 90, "name": "YULITA"}, {"score": 60, "name": "RAIRA WINANDAR"}, {"score": 52, "name": "NAZWA CHAIRUNISA"}, {"score": 66, "name": "DEDE ANDRA"}, {"score": 36, "name": "ANISSA NURFADILLA"}, {"score": 60, "name": "kaila fuji rayani"}, {"score": 34, "name": "DEDE WAFI ABDILAH"}, {"score": 28, "name": "MUHAMAD DENIS FABIANSYAH"}, {"score": 76, "name": "PAHMI ANUGRAH"}, {"score": 46, "name": "DENI MAULANA"}, {"score": 94, "name": "Padilah nur kalam"}, {"score": 64, "name": "DEWI RENGGANIS"}, {"score": 44, "name": "NAYLA PURNAMA SARI"}, {"score": 22, "name": "yoki setiawan"}, {"score": 50, "name": "MUHAMMAD YANDRA AULIA"}, {"score": 34, "name": "irpan ardiana pratama"}, {"score": 44, "name": "FARHAN MAULANA"}, {"score": 44, "name": "MUHAMMAD RENDRA ADE PRASETYO"}, {"score": 50, "name": "ALVIN ALDIANSYAH"}, {"score": 86, "name": "RARA AZZAHRA"}, {"score": 34, "name": "yoki setiawan"}, {"score": 34, "name": "sultan Maulana firdaus"}, {"score": 50, "name": "FEBRI JUNAEDI"}, {"score": 92, "name": "MEISYI NUR AZIZAH"}, {"score": 84, "name": "KELYCA MARVAK ANINDYA"}, {"score": 48, "name": "AAM NURAJIZAH"}, {"score": 74, "name": "TB ALBAR MUBAROK"}, {"score": 80, "name": "ZHAURA SABRIANI BALQIS"}, {"score": 58, "name": "ZELITA NOVIANA PUTRI"}, {"score": 70, "name": "TRI WIDURI FARADILLA"}, {"score": 60, "name": "VICKY PATUROHMAN"}, {"score": 62, "name": "LUTHFIANA"}, {"score": 48, "name": "AKHILA OCTAVIANA"}, {"score": 80, "name": "TIARA MARDIATUS SA'ADAH"}, {"score": 64, "name": "DWI CHIKA ANANTA"}, {"score": 56, "name": "NIRMALA IMATUL HASANAH"}, {"score": 70, "name": "NAJWA DESTIFA"}, {"score": 58, "name": "NIQMA ROAINA"}, {"score": 58, "name": "IRGI FAUZIAN AZIS"}, {"score": 72, "name": "Novika Triyana Ningsih"}, {"score": 36, "name": "ABI YAZID AL-BUSTOMI"}, {"score": 52, "name": "ADLY RIZKI MAULANA"}, {"score": 70, "name": "HILDA NURUL AZIZAH"}, {"score": 40, "name": "SAFIRA NUR MAULIDA"}, {"score": 56, "name": "ADIF PERMANA"}, {"score": 50, "name": "AHDIANA SETIAWAN"}, {"score": 54, "name": "FAUZAN NASRULLAH"}, {"score": 60, "name": "HAISYAM RAMADAN"}, {"score": 54, "name": "MUHAMMAD GIO APRILIO"}, {"score": 50, "name": "QIANUN JUNIAR A.R"}, {"score": 32, "name": "Septian oktapian"}, {"score": 60, "name": "M ADRIAN"}, {"score": 38, "name": "RANDY SAPUTRA"}, {"score": 58, "name": "MISHEL AULIA PUTRI"}, {"score": 86, "name": "MUHAMAD LUTFI RAMDHANI"}, {"score": 36, "name": "ENJI HERIAWAN"}, {"score": 92, "name": "DEVIN EAFAEL"}, {"score": 34, "name": "MUAMAD NUR RAMDANI"}, {"score": 70, "name": "RIDHO PRATAMA NUGRAHA"}, {"score": 36, "name": "RIFAL RIYADI KODIR"}, {"score": 74, "name": "RYAN SIDIK APRIANSYAH"}, {"score": 94, "name": "MEISYA NUR JAZILAH"}, {"score": 84, "name": "RIVAL IRYANTO"}, {"score": 54, "name": "MUHAMMAD PUTRA PRATAMA"}, {"score": 66, "name": "MUHAMMAD NAJMUDIN"}, {"score": 46, "name": "IBRAHIM ALFARO"}, {"score": 54, "name": "DEDE MAEMUNAH"}, {"score": 80, "name": "FAISAL SEPTIANA"}, {"score": 26, "name": "Razwa Aska fadilah"}, {"score": 50, "name": "Dadan nur jaman"}, {"score": 48, "name": "MUHAMAD BAHRUL ALAM"}, {"score": 62, "name": "ALIKHA NURUL QOLBI"}, {"score": 64, "name": "CAHYA PUTRI TRIANI"}, {"score": 64, "name": "MUHAMAD GILANG RAMADHAN"}, {"score": 48, "name": "lean Anggraeni"}, {"score": 42, "name": "DAFFA TSABIT AZZAHID"}, {"score": 50, "name": "MEISILA SARI"}, {"score": 82, "name": "AZZAHRA ISMA YUNITA"}, {"score": 46, "name": "AZAM JAMALUDIN"}, {"score": 76, "name": "Evan Novtavian"}, {"score": 80, "name": "LEDY NANDA MUFIDA"}, {"score": 54, "name": "ALPIN ANDRIAN"}, {"score": 60, "name": "RA'ID ABDULLAH"}, {"score": 50, "name": "RAFKA ALIBRAHIM"}, {"score": 74, "name": "RIZKI TRISAN NURFIANSYAH"}, {"score": 62, "name": "RAKA PERWATA"}, {"score": 84, "name": "Erik Gepriyanto 8c"}, {"score": 46, "name": "NAZRIL MAULANA"}, {"score": 52, "name": "NAURA OKTAVIANI"}, {"score": 68, "name": "AJENG MUNAWAROH"}, {"score": 48, "name": "SISKA PURNAMA SARI"}, {"score": 56, "name": "ADE FAISAL"}, {"score": 32, "name": "SAHBAN RAMADDANI"}, {"score": 20, "name": "nezar aidil hakim"}, {"score": 52, "name": "SITI YAUMI NAFISA"}, {"score": 78, "name": "NAZLLA NURFITRIA Al'SYAHWALIA"}, {"score": 34, "name": "SUCI NURYANTI"}, {"score": 56, "name": "ZAILA MARSYA HAZIRA"}, {"score": 78, "name": "NIDA NURUL HASANAH"}, {"score": 74, "name": "VIKI DWI YANUAR"}, {"score": 60, "name": "ZAHIRA NAURA KANIZ"}, {"score": 38, "name": "EKA AMIN HIDAYAT"}, {"score": 32, "name": "ARIP PADILAH"}, {"score": 60, "name": "REZKY ADIT YA"}, {"score": 48, "name": "MARIO REIFKY PUTRA"}, {"score": 64, "name": "Naura Athaya khalisatuzzahra"}, {"score": 94, "name": "Aaz Muiz"}, {"score": 48, "name": "CALLISA AULIA PUTRI"}, {"score": 76, "name": "MAHER SETIAWAN"}, {"score": 50, "name": "TINA MAULANA"}, {"score": 42, "name": "KIRAN ANDITA OKTAVIANI"}, {"score": 40, "name": "Abdul Aziz raodotun nabawi"}, {"score": 66, "name": "REYFAD MAULANA ARRAFI"}, {"score": 58, "name": "PASHA PUTRA PRATAMA"}, {"score": 38, "name": "NURON WAFY BASORY"}, {"score": 58, "name": "MUHAMMAD NIZAM RAMDANI"}, {"score": 50, "name": "ZASKIA HAMZAH"}, {"score": 72, "name": "RAKA SYAKIR RAMDHANY"}, {"score": 48, "name": "TANIA PUTRI ELVINA"}, {"score": 46, "name": "KHOERUL AZAM"}, {"score": 60, "name": "YAZAN MUHAMAD AL FAHRI"}, {"score": 58, "name": "MUHAMAD AHSANUL PIQRI"}, {"score": 42, "name": "ABDUL MAQI MAULANA ISMAIL"}, {"score": 56, "name": "Friska fadhilah zilvi"}, {"score": 68, "name": "ANISA SYAIDATUL RIZQIYA"}, {"score": 56, "name": "DILLA NUR FADILLAH"}, {"score": 54, "name": "MUHAMAD AZRIL KAELANI"}, {"score": 52, "name": "FATHIR MUHAMAD"}, {"score": 78, "name": "RIZWAN AFRIZAL"}, {"score": 80, "name": "NAYLA FATIMATUZZAHRA"}, {"score": 68, "name": "RACHEL INDAH CANTIKA"}, {"score": 50, "name": "ZAQI MAULANA RIZIQ"}, {"score": 50, "name": "RIAN OKTAVYAN"}, {"score": 86, "name": "HUSNA MAULIDA RAMADHANI"}, {"score": 66, "name": "DEDE TAUFIK HIDAYAT"}, {"score": 58, "name": "ADITYA AUFAA GUMILANG"}, {"score": 64, "name": "ALIF SETIAWANSAH"}, {"score": 80, "name": "MARWAH KHOERUNNISA"}, {"score": 38, "name": "ZIDAN ARDIYANSAH"}, {"score": 44, "name": "ZANET ROFIFFAH"}, {"score": 72, "name": "RAKHEL RAHMAWATI"}];
+const $ = id => document.getElementById(id);
+const status = n => n >= 76 ? "pass" : "fail";
+function updateStats(){
+ const total=data.length, sum=data.reduce((a,b)=>a+b.score,0), passed=data.filter(x=>x.score>=76).length;
+ $("total").textContent=total; $("average").textContent=(sum/total).toFixed(1);
+ $("passed").textContent=passed; $("remedial").textContent=total-passed;
+}
+function render(){
+ const q=$("search").value.trim().toLocaleLowerCase("id"), f=$("filter").value, s=$("sort").value;
+ let list=data.map((x,i)=>({...x,index:i})).filter(x=>x.name.toLocaleLowerCase("id").includes(q)).filter(x=>f==="all"||status(x.score)===f);
+ if(s==="high")list.sort((a,b)=>b.score-a.score||a.index-b.index);
+ if(s==="low")list.sort((a,b)=>a.score-b.score||a.index-b.index);
+ if(s==="az")list.sort((a,b)=>a.name.localeCompare(b.name,"id"));
+ $("rows").innerHTML=list.map((x,i)=>`<tr><td class="num">${i+1}</td><td>${escapeHTML(x.name)}</td><td class="score ${status(x.score)}">${x.score} / 100</td><td><div class="bar"><i style="width:${x.score}%"></i></div></td><td><span class="status ${status(x.score)}">${status(x.score)==="pass"?"TUNTAS":"REMEDIAL"}</span></td></tr>`).join("");
+ $("shown").textContent=`Menampilkan ${list.length} dari ${data.length} data`;
+ $("empty").hidden=list.length!==0;
+}
+function escapeHTML(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+["search","filter","sort"].forEach(id=>$(id).addEventListener(id==="search"?"input":"change",render));
+updateStats();render();
+
+// Partikel warna-warni: mengikuti pointer, sentuhan, dan gerak perangkat secara ringan.
+(()=>{
+ const canvas=$("particles"),ctx=canvas.getContext("2d");let w=0,h=0,pts=[],pointer={x:-9999,y:-9999};
+ const colors=[185,205,230,270,310,345,45,130];
+ function resize(){w=canvas.width=innerWidth*devicePixelRatio;h=canvas.height=innerHeight*devicePixelRatio;canvas.style.width=innerWidth+"px";canvas.style.height=innerHeight+"px";ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);w=innerWidth;h=innerHeight;pts=Array.from({length:Math.min(85,Math.floor(w/13))},()=>({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35,r:1+Math.random()*2,hue:colors[Math.floor(Math.random()*colors.length)]}));}
+ function move(e){const t=e.touches?e.touches[0]:e;pointer.x=t.clientX;pointer.y=t.clientY;}
+ addEventListener("resize",resize,{passive:true});addEventListener("pointermove",move,{passive:true});addEventListener("touchmove",move,{passive:true});
+ addEventListener("pointerleave",()=>pointer={x:-9999,y:-9999});
+ function draw(){ctx.clearRect(0,0,w,h);for(let i=0;i<pts.length;i++){let p=pts[i],dx=p.x-pointer.x,dy=p.y-pointer.y,d=Math.hypot(dx,dy);if(d<105&&d>0){p.x+=dx/d*1.1;p.y+=dy/d*1.1;}p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>w)p.vx*=-1;if(p.y<0||p.y>h)p.vy*=-1;
+ ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fillStyle=`hsla(${p.hue},95%,68%,.8)`;ctx.shadowBlur=12;ctx.shadowColor=`hsl(${p.hue},95%,65%)`;ctx.fill();ctx.shadowBlur=0;
+ for(let j=i+1;j<pts.length;j++){let b=pts[j],dd=Math.hypot(p.x-b.x,p.y-b.y);if(dd<105){ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(b.x,b.y);ctx.strokeStyle=`rgba(100,190,255,${(1-dd/105)*.13})`;ctx.lineWidth=1;ctx.stroke();}}
+ }requestAnimationFrame(draw);}
+ resize();draw();
+})();
+const hero=$("hero");
+addEventListener("pointermove",e=>{if(innerWidth<760)return;const r=hero.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;hero.style.transform=`perspective(900px) rotateY(${x*2}deg) rotateX(${-y*2}deg) translateY(-2px)`;},{passive:true});
+addEventListener("pointerleave",()=>hero.style.transform="none");
+</script>
+</body></html>
